@@ -1,0 +1,39 @@
+📝 Overview
+This project focuses on predicting vaccination behavior using survey data. The goal is to build machine learning models that estimate the probability of an individual receiving both the H1N1 vaccine and the seasonal vaccine. This analysis explores demographic factors and individual opinions to understand the drivers behind immunization decisions.
+
+🧰 Tech Stack & Dependencies
+This project uses a robust data science pipeline:
+
+Python 3.x: Core programming language.
+
+Pandas/NumPy: For data manipulation, feature engineering, and cleaning.
+
+Scikit-Learn: For preprocessing (imputation, scaling, encoding) and model building (Logistic Regression, Random Forest).
+
+TensorFlow/Keras: For building and training Multilayer Perceptron (MLP) neural networks.
+
+Matplotlib: For visualizing model performance, AUC/ROC curves, and feature importance.
+
+🛠️ Installation & Setup
+Clone the repository:
+
+Bash
+git clone [your-repo-url]
+cd [your-repo-folder]
+Install dependencies:
+
+Bash
+pip install pandas numpy matplotlib scikit-learn tensorflow
+🚀 Usage
+Run the analysis: Execute the notebook or script MIS548_Project_Problem1_Vaccine.py.
+
+Data Pipeline: The script automatically fetches data from specified URLs, merges feature and label sets, and processes them through an integrated Scikit-Learn pipeline.
+
+Comparison: The output provides a performance comparison between three models (Logistic Regression, Random Forest, and Neural Networks) based on Mean ROC AUC.
+
+🧠 How It Works
+Feature Processing: Categorical variables are one-hot encoded, and numerical data is scaled using a ColumnTransformer pipeline.
+
+Model Training: Models are trained to output probability scores for two distinct targets (H1N1 and seasonal vaccines).
+
+Evaluation: Performance is assessed using ROC AUC metrics and visualized through confusion matrices to check for prediction accuracy at a 0.5 probability threshold.
